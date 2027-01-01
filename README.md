@@ -1,10 +1,10 @@
-![Visora — Be seen by AI](og-image.png)
+![Visora - Be seen by AI](og-image.png)
 
-# Visora — Free AI Visibility Checker
+# Visora - Free AI Visibility Checker
 
 **Be seen by AI. Paste your page HTML and get an instant AI-search readiness score: title, meta, Open Graph, schema, headings and llms.txt signals.**
 
-Free, open source, no sign-up and no API key. Everything runs locally in the browser — your data never leaves your device.
+Free, open source, no sign-up and no API key. Everything runs locally in the browser - your data never leaves your device.
 
 ## Use it
 
@@ -19,9 +19,9 @@ node test/run.test.js   # run the test suite
 
 ## How it works
 
-- `lib.js` — pure, dependency-free logic (also loadable in Node).
-- `app.js` — small browser UI wiring.
-- `index.html` + `styles.css` — the page. No build step, no framework.
+- `lib.js` - pure, dependency-free logic (also loadable in Node).
+- `app.js` - small browser UI wiring.
+- `index.html` + `styles.css` - the page. No build step, no framework.
 
 ## Roadmap
 
@@ -33,7 +33,7 @@ Issues and pull requests are welcome. If something produces weak output, open an
 
 Want the full audit and fixes done for you? Start with [AI Spotlight](https://getaispotlight.com).
 
-Built by **Er Mahmodul**, Full-Stack AI Engineer and founder of [AI Spotlight](https://getaispotlight.com). MIT licence — see [LICENSE](LICENSE).
+Built by **Er Mahmodul**, Full-Stack AI Engineer and founder of [AI Spotlight](https://getaispotlight.com). MIT licence - see [LICENSE](LICENSE).
 
 ## Who is it for
 
