@@ -24,6 +24,12 @@ No sign-up. No API key. Your HTML stays in your browser, nothing is uploaded.
 
 ![Visora example result](screenshot.png)
 
+![Visora checks 50 AI crawlers](screenshot-crawlers.png)
+
+![Visora exact fixes](screenshot-fixes.png)
+
+![How to use Visora](screenshot-guide.png)
+
 ```bash
 git clone https://github.com/Mahmodulhb786/visora.git
 cd visora
