@@ -22,6 +22,8 @@ Free, open source, no sign-up and no API key. Everything runs locally in the bro
 
 No sign-up. No API key. Your HTML stays in your browser, nothing is uploaded.
 
+![Visora example result](screenshot.png)
+
 ```bash
 git clone https://github.com/Mahmodulhb786/visora.git
 cd visora
