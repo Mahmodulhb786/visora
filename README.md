@@ -11,6 +11,17 @@ Free, open source, no sign-up and no API key. Everything runs locally in the bro
 - **Live demo:** https://mahmodulhb786.github.io/visora/
 - **Locally:** clone the repo and open `index.html`, or run `npx serve .`
 
+## Guide
+
+1. Open the live demo link above.
+2. Paste your website URL and click **Fetch page + robots.txt**. If the fetch is blocked, open your page, view source, copy the HTML and paste it in the big box.
+3. Paste your robots.txt if you have it. Visora checks if 50 AI crawlers can read your site, including ChatGPT, Gemini, Perplexity and Claude.
+4. Click run. You get a score out of 100, what passed, what failed, and the exact fixes to do first.
+5. Download the report or the fixed robots.txt file and apply the fixes on your site.
+6. Run the check again. A higher score means AI search can find, read and cite your page more easily.
+
+No sign-up. No API key. Your HTML stays in your browser, nothing is uploaded.
+
 ```bash
 git clone https://github.com/Mahmodulhb786/visora.git
 cd visora
