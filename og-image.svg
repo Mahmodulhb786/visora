@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f17"/><stop offset="1" stop-color="#2a1230"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect x="70" y="70" width="1060" height="490" rx="28" fill="none" stroke="#fb7185" stroke-width="3"/>
+<text x="110" y="220" font-family="Arial, sans-serif" font-size="110" font-weight="bold" fill="#ffffff">VISORA</text>
+<text x="114" y="300" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fb7185">Be seen by AI.</text>
+<text x="114" y="375" font-family="Arial, sans-serif" font-size="40" fill="#dce6f5">Free AI visibility checker</text>
+<text x="114" y="430" font-family="Arial, sans-serif" font-size="34" fill="#a0afc8">50 AI crawlers • Score /100 • Exact fixes</text>
+<text x="114" y="510" font-family="Arial, sans-serif" font-size="30" fill="#8291aa">by Er Mahmodul — AI Spotlight</text>
+</svg>

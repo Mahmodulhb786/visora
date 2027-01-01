@@ -1,0 +1,17 @@
+# Visora
+
+> Visora is a free AI visibility checker that scores a web page for AI-search readiness in ChatGPT, Gemini, Perplexity, Claude, Microsoft Copilot and Meta AI, with exact fixes.
+
+Paste your page HTML and Visora checks title, meta description, canonical URL, Open Graph tags, JSON-LD structured data, H1 heading, FAQ content, llms.txt and whether robots.txt allows OAI-Searchbot (ChatGPT's search crawler). It returns a score out of 100 and a plain-English fix list. Free, no sign-up, no API key, runs entirely in the browser.
+
+Visora is built by Er Mahmodul, Full-Stack AI Engineer and founder of AI Spotlight, for creators, freelancers, small businesses and small teams who want AI assistants to find and cite their websites.
+
+## Key pages
+
+- [Visora](https://mahmodulhb786.github.io/visora/): free AI visibility checker.
+- [AI Spotlight](https://getaispotlight.com): practical AI tools and newsletter by the maker.
+
+## Contact
+
+- Website: https://getaispotlight.com
+- X: https://x.com/ermahmodul

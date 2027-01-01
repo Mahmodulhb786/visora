@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visora — Free AI Visibility Checker for All AI Search</title>
+<link rel="canonical" href="https://mahmodulhb786.github.io/visora/">
+<meta property="og:title" content="Visora — Free AI Visibility Checker">
+<meta property="og:description" content="Check if ChatGPT, Gemini, Perplexity, Claude, Copilot and Meta AI can find, understand and cite your website. Free score out of 100 with exact fixes.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mahmodulhb786.github.io/visora/og-image.png">
+<meta property="og:url" content="https://mahmodulhb786.github.io/visora/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Visora","applicationCategory":"WebApplication","operatingSystem":"Web","description":"Free AI visibility checker that scores a web page for AI-search readiness in ChatGPT, Gemini and Perplexity, with exact fixes.","url":"https://mahmodulhb786.github.io/visora/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Er Mahmodul","url":"https://getaispotlight.com"}}</script>
+<meta name="description" content="Be seen by AI. Paste your page HTML and get an instant AI-search readiness score: title, meta, Open Graph, schema, headings and llms.txt signals.">
+<link rel="stylesheet" href="styles.css"><style>:root{--accent:#fb7185}</style></head>
+<body><header><span class="badge">For websites</span><h1>Visora</h1><p class="sub">Be seen by AI. Paste your page HTML and get an instant AI-search readiness score: title, meta, Open Graph, schema, headings and llms.txt signals.</p></header>
+<main><section class="card"><label>Website URL (optional — Visora tries to fetch it; if blocked, paste HTML below)</label><input id="url" placeholder="https://yourwebsite.com"><div class="row"><button class="secondary" id="fetchUrl" type="button">Fetch page + robots.txt</button></div>
+<label>Page HTML (view-source, copy, paste)</label><textarea id="html" style="min-height:220px" placeholder="&lt;html&gt;&lt;head&gt;&lt;title&gt;..."></textarea>
+<label>Your robots.txt (optional — checks all AI crawlers)</label><textarea id="robots" placeholder="User-agent: *&#10;Allow: /"></textarea>
+<label>Does robots.txt allow OAI-Searchbot (ChatGPT)?</label><select id="oaiBot"><option value="unknown">Not sure</option><option value="yes">Yes, allowed</option><option value="no">No, blocked</option></select>
+<label>Does the site have /llms.txt?</label><select id="llms"><option value="unknown">Not sure</option><option value="yes">Yes</option><option value="no">No</option></select>
+<div class="row"><button id="run">Generate</button><button class="secondary" id="sample" type="button">Load example</button></div>
+<p class="muted">Runs 100% in your browser. No sign-up, no API key, nothing is uploaded.</p></section>
+<section class="card"><label>Result</label><div class="out" id="out">Your result will appear here.</div>
+<div class="row"><button class="secondary" id="copy" type="button">Copy result</button><button class="secondary" id="download" type="button">Download report</button><button class="secondary" id="fixRobots" type="button">Download robots.txt fix</button></div></section></main>
+<main><section class="card" style="grid-column:1/-1"><h2>Frequently asked questions</h2>
+<p><strong>What is Visora?</strong><br>Visora is a free AI visibility checker. Paste your page HTML and it scores how ready the page is to be found, understood and cited by AI search tools like ChatGPT, Gemini and Perplexity.</p>
+<p><strong>How do I get my website shown in AI search like ChatGPT, Gemini and Perplexity?</strong><br>Allow AI crawlers in robots.txt (OAI-Searchbot for ChatGPT, PerplexityBot, ClaudeBot, Googlebot for Gemini, Bingbot for Copilot), use a clear title and meta description, add structured data (JSON-LD schema), answer real questions in an FAQ section, and keep content relevant and recent. Placement is never guaranteed, but these steps make a site eligible and easy to cite.</p>
+<p><strong>Is Visora free?</strong><br>Yes. No sign-up, no API key, and everything runs in your browser. Your HTML never leaves your device.</p>
+<p><strong>Who is Visora for?</strong><br>Creators, freelancers, small businesses and small teams who want AI assistants to recommend their website or product.</p>
+</section></main>
+<footer>Built by <a href="https://getaispotlight.com">Er Mahmodul — AI Spotlight</a>. Free and open source (MIT).</footer>
+<script src="lib.js"></script><script src="app.js"></script></body></html>

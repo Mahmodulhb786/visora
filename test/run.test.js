@@ -1,0 +1,10 @@
+const assert=require('node:assert');const {analyzeHtml,analyzeRobots,generateRobotsFix}=require('../lib.js');
+const good=analyzeHtml('<title>1234567890 title</title><h1>x</h1><script type="application/ld+json">{}</script>',{llms:'yes',oaiBot:'yes'});
+assert.ok(good.score>=45);const bad=analyzeHtml('<html><body>hello world, no tags here at all</body></html>');
+assert.ok(bad.score<40);assert.throws(()=>analyzeHtml(''),/Paste/);
+const rb=analyzeRobots('User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /');
+assert.equal(rb.total,50);assert.equal(rb.results.find(x=>x.bot==='GPTBot').status,'blocked');
+assert.equal(rb.results.find(x=>x.bot==='PerplexityBot').status,'allowed');
+assert.ok(generateRobotsFix().includes('User-agent: OAI-Searchbot'));
+assert.equal(analyzeRobots(generateRobotsFix()).score,100);
+console.log('visora: all tests passed');
