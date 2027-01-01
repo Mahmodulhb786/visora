@@ -8,7 +8,7 @@ Free, open source, no sign-up and no API key. Everything runs locally in the bro
 
 ## Use it
 
-- **Live demo:** enable GitHub Pages for this repo (Settings → Pages → deploy from `main`, root), then open the Pages URL.
+- **Live demo:** https://mahmodulhb786.github.io/visora/
 - **Locally:** clone the repo and open `index.html`, or run `npx serve .`
 
 ```bash
