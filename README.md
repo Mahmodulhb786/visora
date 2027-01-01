@@ -6,6 +6,10 @@
 
 Free, open source, no sign-up and no API key. Everything runs locally in the browser - your data never leaves your device.
 
+**[Live demo](https://mahmodulhb786.github.io/visora/)** · **[AI Spotlight website](https://getaispotlight.com)** · **[AI Spotlight newsletter](https://getaispotlight.substack.com)** · **[Er Mahmodul on X](https://x.com/ermahmodul)**
+
+Visora is built by [Er Mahmodul](https://getaispotlight.com), Full-Stack AI Engineer and founder of [AI Spotlight](https://getaispotlight.com). Read the [AI Spotlight newsletter](https://getaispotlight.substack.com) for practical AI tools for creators, freelancers, small businesses and small teams.
+
 ## Use it
 
 - **Live demo:** https://mahmodulhb786.github.io/visora/
